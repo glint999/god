@@ -1,4 +1,4 @@
-# top_stars_gharchive
+# GITHUB top stars gharchive
 
 这是一个用于统计 GitHub 上每天（或任意时段）STAR 增长最多仓库的工具，基于 GH Archive（https://www.gharchive.org/）的 hourly 事件流。
 
